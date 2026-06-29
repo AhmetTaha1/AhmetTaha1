@@ -1,4 +1,4 @@
-<h1 align="left">Hello 👋 I'm Ahmet</h1>
+<h1 align="left">Hello I'm Ahmet</h1>
 
 <p align="left">
 Computer Engineering Graduate • Backend Development
